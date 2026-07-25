@@ -151,6 +151,7 @@ TW_INCLUDE_NTFS_3G := true
 TARGET_USES_MKE2FS := true
 TW_Y_OFFSET := 52
 TW_H_OFFSET := -52
+TW_INCLUDE_FASTBOOTD := true
 TARGET_USE_CUSTOM_LUN_FILE_PATH := "/config/usb_gadget/g1/functions/mass_storage.0/lun.%d/file"
 TW_USE_SAMSUNG_HAPTICS := true
 TARGET_SUPPORTS_64_BIT_APPS := false
